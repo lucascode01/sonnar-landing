@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lucascode01.github.io/sonnar-landing/sitemap.xml

@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Excluir conta — Sonnar</title>
+<meta name="description" content="Como excluir sua conta e seus dados do Sonnar: passo a passo no app e pedido por e-mail para quem não tem mais acesso. Exclusão imediata.">
+<link rel="canonical" href="https://lucascode01.github.io/sonnar-landing/excluir-conta/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#040705">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Sonnar">
+<meta property="og:title" content="Excluir conta — Sonnar">
+<meta property="og:description" content="Como excluir sua conta e seus dados do Sonnar: passo a passo no app e pedido por e-mail para quem não tem mais acesso. Exclusão imediata.">
+<meta property="og:url" content="https://lucascode01.github.io/sonnar-landing/excluir-conta/">
+<meta property="og:image" content="https://lucascode01.github.io/sonnar-landing/img/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Radar verde do Sonnar mostrando prestadores de serviço por perto">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../img/favicon.png">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="preload" href="../fonts/display-800.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:"Sonnar Display";src:url(../fonts/display-800.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:"Sonnar Body";src:url(../fonts/body-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Sonnar Body";src:url(../fonts/body-600.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{
+  --abyss:#040705;--panel:#0b130e;--panel2:#101b14;
+  --phos:#00ff14;--phos-dim:#0b6f18;--ring:#5b615d;
+  --bone:#e8f0ea;--mute:#9aa79e;--line:rgba(232,240,234,.14);
+  --paper:#f2f5f1;--ink:#101512;--ink-mute:#44504a;--link:#0a6b12;
+  --display:"Sonnar Display","Arial Narrow",Impact,sans-serif;
+  --body:"Sonnar Body",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --pad:clamp(20px,5vw,64px);--max:1160px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--abyss);color:var(--bone);font:400 17px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:800;line-height:.98;letter-spacing:.005em;margin:0}
+p{margin:0}
+.wrap{max-width:var(--max);margin:0 auto;padding-inline:var(--pad)}
+:focus-visible{outline:3px solid var(--phos);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:12px;top:-60px;background:var(--phos);color:#021004;padding:10px 16px;border-radius:8px;font-weight:600;z-index:100;text-decoration:none}
+.skip:focus{top:12px}
+
+/* topo */
+.top{display:flex;align-items:center;justify-content:space-between;height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font:800 30px/1 var(--display);letter-spacing:.02em}
+.brand img{width:38px;height:38px;border-radius:10px}
+.top nav{display:flex;gap:26px;font-size:15px}
+.top nav a{color:var(--mute);text-decoration:none;padding:10px 0}
+.top nav a:hover{color:var(--bone)}
+.top .pill{color:#021004;background:var(--phos);padding:10px 18px;border-radius:999px;font-weight:600;text-decoration:none;font-size:15px}
+@media(max-width:720px){.top nav a:not(.pill){display:none}}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:clamp(28px,5vw,64px) 0 clamp(48px,7vw,96px)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,56px);align-items:center}
+h1{font-size:clamp(52px,6.8vw,100px);text-wrap:balance}
+.lede{margin-top:22px;max-width:30em;font-size:clamp(17px,1.7vw,20px);color:#c5d0c8}
+.stores{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:30px}
+.stores a{display:block;line-height:0;border-radius:10px}
+.stores .ios img{height:48px;width:auto}
+.stores .and img{height:70px;width:auto;margin:-11px -4px}
+.is-android .stores .ios{order:2}.is-android .stores .and{order:1}
+.fine{margin-top:14px;font-size:14px;color:var(--mute)}
+.qr{display:none;margin-top:26px;align-items:center;gap:16px;color:var(--mute);font-size:14px;max-width:24em}
+.qr svg{width:92px;height:92px;border-radius:8px;background:#fff;padding:6px;flex:none}
+@media(min-width:960px) and (hover:hover) and (pointer:fine){.qr{display:flex}}
+
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.radar-wrap{width:min(78%,440px)}.dot b{font-size:12px;padding:2px 6px}}
+/* radar */
+.radar-wrap{position:relative;justify-self:center;width:min(100%,560px)}
+.radar{position:relative;aspect-ratio:1;width:100%}
+.radar svg{position:absolute;inset:0;width:100%;height:100%}
+.sweep{position:absolute;inset:3%;border-radius:50%;background:conic-gradient(from 0deg,transparent 0 240deg,rgba(0,255,20,.04) 270deg,rgba(0,255,20,.34) 358deg,var(--phos) 360deg);animation:spin 6s linear infinite;-webkit-mask:radial-gradient(circle,transparent 0 11%,#000 11.5%);mask:radial-gradient(circle,transparent 0 11%,#000 11.5%)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.dot{position:absolute;width:0;height:0;animation:hit 6s linear infinite backwards;animation-delay:var(--d);opacity:.3}
+.dot i{position:absolute;left:-6px;top:-6px;width:12px;height:12px;border-radius:50%;background:var(--phos);box-shadow:0 0 0 0 rgba(0,255,20,.6)}
+.dot b{position:absolute;left:14px;top:-11px;white-space:nowrap;font:600 13px/1.2 var(--body);color:var(--bone);background:rgba(4,7,5,.82);border:1px solid var(--line);padding:3px 8px;border-radius:6px}
+.dot.l b{left:auto;right:14px}
+.dot small{color:var(--phos);font-weight:600;margin-left:5px}
+@keyframes hit{0%{opacity:1}4%{opacity:1}60%{opacity:.34}100%{opacity:.3}}
+.dot i{animation:pulse 6s linear infinite backwards;animation-delay:var(--d)}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(0,255,20,.7);transform:scale(1.5)}12%{box-shadow:0 0 0 22px rgba(0,255,20,0);transform:scale(1)}100%{transform:scale(1)}}
+.you{position:absolute;left:50%;top:50%;width:14px;height:14px;margin:-7px;border-radius:50%;background:var(--bone);box-shadow:0 0 0 5px rgba(232,240,234,.16)}
+.radar-cap{margin-top:10px;text-align:center;font-size:13px;color:var(--mute)}
+
+/* seções */
+section{padding:clamp(56px,8vw,112px) 0}
+.sec-head{max-width:46rem;margin-bottom:clamp(28px,4vw,56px)}
+h2{font-size:clamp(40px,6vw,76px)}
+.sec-head p{margin-top:16px;color:#c5d0c8;max-width:36em}
+.band{background:var(--panel);border-block:1px solid var(--line)}
+
+/* como funciona */
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:0;counter-reset:s}
+.steps li{position:relative;padding:0 28px 0 0;counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:52px;height:52px;border-radius:50%;border:2px solid var(--phos);color:var(--phos);font:800 28px/1 var(--display);background:var(--abyss);position:relative;z-index:1}
+.steps li::after{content:"";position:absolute;left:52px;right:0;top:25px;height:2px;background:linear-gradient(90deg,var(--phos-dim),transparent)}
+.steps li:last-child::after{display:none}
+.steps h3{font-size:32px;margin:22px 0 8px}
+.steps p{color:#c5d0c8;max-width:20em}
+@media(max-width:820px){
+  .steps{grid-template-columns:1fr;gap:34px}
+  .steps li{padding:0 0 0 72px}
+  .steps li::before{position:absolute;left:0;top:0}
+  .steps li::after{left:25px;right:auto;top:52px;bottom:-34px;width:2px;height:auto;background:linear-gradient(180deg,var(--phos-dim),transparent)}
+  .steps h3{margin-top:0}
+}
+
+/* dois lados */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,3vw,32px)}
+.side{background:var(--panel2);border:1px solid var(--line);border-radius:20px;padding:clamp(24px,3.4vw,40px)}
+.side h3{font-size:clamp(34px,4vw,48px);margin-bottom:14px}
+.side p{color:#c5d0c8}
+.side ul{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+.side li{padding-left:26px;position:relative;color:var(--bone)}
+.side li::before{content:"";position:absolute;left:2px;top:.72em;width:10px;height:10px;border-radius:50%;background:var(--phos)}
+.side.pro{border-color:rgba(0,255,20,.35)}
+@media(max-width:820px){.two{grid-template-columns:1fr}}
+
+/* telas */
+.phones{display:flex;gap:clamp(14px,3vw,36px);justify-content:center;overflow-x:auto;padding:8px var(--pad) 18px;scroll-snap-type:x mandatory}
+.phone-fig{margin:0;flex:none;scroll-snap-align:center;text-align:center}
+.phone-fig figcaption{margin-top:16px;font-size:15px;color:var(--mute);max-width:15em;margin-inline:auto}
+.phone{width:230px;height:468px;border-radius:36px;border:7px solid #1c261f;background:#000;position:relative;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,255,20,.25)}
+.phone::before{content:"";position:absolute;left:50%;top:8px;width:70px;height:18px;margin-left:-35px;border-radius:12px;background:#1c261f;z-index:3}
+.ui{position:absolute;inset:0;padding:40px 14px 14px;font-size:12px;text-align:left}
+.ui .bar{display:flex;gap:6px;align-items:center;background:#161f19;border-radius:999px;padding:8px 12px;color:var(--mute);font-size:12px}
+.ui .map{position:relative;margin:14px auto 0;width:170px;height:170px}
+.ui .map svg{width:100%;height:100%}
+.ui .sheet{position:absolute;left:0;right:0;bottom:0;background:#121b15;border-radius:20px 20px 0 0;padding:14px;border-top:1px solid var(--line)}
+.ui .row{display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px solid var(--line);color:var(--bone)}
+.ui .row:last-child{border:0}
+.ui .row span:last-child{color:var(--phos);font-weight:600}
+.ui .av{width:62px;height:62px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#2e6b36,#0d2a12);margin:6px auto 10px;display:grid;place-items:center;font:800 28px var(--display);color:var(--phos)}
+.ui .c{text-align:center}
+.ui .stars{color:var(--phos);letter-spacing:2px;margin:4px 0 12px}
+.ui .chip{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:4px 10px;margin:0 4px 6px 0;color:var(--bone)}
+.ui .btnx{display:block;text-align:center;background:var(--phos);color:#021004;font-weight:600;border-radius:12px;padding:11px;margin-top:12px}
+.ui .btnx.ghost{background:none;border:1px solid var(--line);color:var(--bone)}
+.ui .sw{display:flex;justify-content:space-between;align-items:center;background:#121b15;border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:12px}
+.ui .tg{width:42px;height:24px;border-radius:999px;background:var(--phos);position:relative}
+.ui .tg::after{content:"";position:absolute;right:3px;top:3px;width:18px;height:18px;border-radius:50%;background:#021004}
+.ui .rng{height:6px;border-radius:3px;background:linear-gradient(90deg,var(--phos) 45%,#2a332d 45%);margin:10px 0 4px}
+.ui .h4{margin:14px 0 2px;font:800 22px/1 var(--display);letter-spacing:.01em}
+.disc{text-align:center;margin-top:8px;font-size:13px;color:var(--mute)}
+
+/* controle */
+.ctrl{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(22px,3vw,40px) clamp(20px,3vw,44px)}
+.ctrl div{border-top:2px solid var(--phos);padding-top:16px}
+.ctrl h3{font-size:30px;margin-bottom:8px}
+.ctrl p{color:#c5d0c8;font-size:16px}
+@media(max-width:900px){.ctrl{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.ctrl{grid-template-columns:1fr}}
+
+/* faq */
+.faq{max-width:48rem}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:20px 40px 20px 0;font:600 18px/1.4 var(--body);position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:14px;font:400 28px var(--body);color:var(--phos);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 0 22px;color:#c5d0c8;max-width:40em}
+details a{color:var(--phos)}
+
+/* cta final */
+.final{text-align:center}
+.final h2{font-size:clamp(46px,8vw,104px);margin-bottom:26px;text-wrap:balance}
+.final .stores{justify-content:center}
+
+/* rodapé */
+footer{border-top:1px solid var(--line);padding:44px 0 56px;font-size:14px;color:var(--mute)}
+.foot{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:32px}
+footer h2{font:600 15px/1.3 var(--body);color:var(--bone);margin-bottom:12px;letter-spacing:0}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+footer a{color:var(--mute);text-underline-offset:3px}
+footer a:hover{color:var(--bone)}
+footer address{font-style:normal;line-height:1.6}
+.copy{margin-top:32px;padding-top:20px;border-top:1px solid var(--line);font-size:13px}
+@media(max-width:760px){.foot{grid-template-columns:1fr}}
+
+/* consentimento (só existe com PIXEL_ID) */
+.consent{position:fixed;left:12px;right:12px;bottom:12px;z-index:90;max-width:640px;margin-inline:auto;background:#fff;color:var(--ink);border-radius:16px;padding:18px 20px;box-shadow:0 12px 40px rgba(0,0,0,.5);font-size:15px}
+.consent[hidden]{display:none}
+.consent p{margin-bottom:14px}.consent a{color:var(--link)}
+.consent div{display:flex;gap:10px}
+.consent button{flex:1;font:600 15px var(--body);padding:12px;border-radius:10px;border:2px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer}
+.consent button.ok{background:var(--ink);color:#fff}
+
+/* páginas legais e /ir */
+.doc-body{background:var(--paper);color:var(--ink)}
+.doc-top{background:var(--abyss);color:var(--bone)}
+.doc{padding:clamp(36px,6vw,80px) 0 clamp(56px,8vw,110px)}
+.doc .wrap{max-width:820px}
+.doc h1{font-size:clamp(46px,8vw,92px);color:var(--ink);margin-bottom:14px}
+.doc .meta{color:var(--ink-mute);font-size:15px;margin-bottom:34px}
+.doc .intro{font-size:19px;line-height:1.55;margin-bottom:30px}
+.doc h2{font-size:clamp(30px,4vw,42px);color:var(--ink);margin:44px 0 12px;scroll-margin-top:16px}
+.doc h3{font:600 18px/1.4 var(--body);margin:24px 0 6px;color:var(--ink)}
+.doc p,.doc li{max-width:68ch}
+.doc p{margin:0 0 14px}
+.doc ul,.doc ol{margin:0 0 16px;padding-left:22px}
+.doc li{margin-bottom:6px}
+.doc a{color:var(--link);text-underline-offset:3px}
+.doc .toc{background:#fff;border:1px solid #d4dcd5;border-radius:14px;padding:18px 22px;margin-bottom:10px;columns:2;column-gap:28px}
+.doc .toc a{display:block;padding:3px 0;text-decoration:none}
+.doc .toc a:hover{text-decoration:underline}
+@media(max-width:620px){.doc .toc{columns:1}}
+.doc .note{background:#e3f4e5;border-left:4px solid var(--link);padding:14px 18px;border-radius:0 10px 10px 0;margin:18px 0}
+.doc table{width:100%;border-collapse:collapse;margin:12px 0 20px;font-size:15px;display:block;overflow-x:auto}
+.doc th,.doc td{text-align:left;vertical-align:top;border:1px solid #cbd4cc;padding:9px 12px;min-width:120px}
+.doc th{background:#e6ece7}
+.doc ol.steps-l{padding-left:0;list-style:none;counter-reset:n}
+.doc ol.steps-l li{counter-increment:n;position:relative;padding:4px 0 14px 54px}
+.doc ol.steps-l li::before{content:counter(n);position:absolute;left:0;top:0;width:38px;height:38px;border-radius:50%;background:var(--ink);color:var(--phos);display:grid;place-items:center;font:800 22px var(--display)}
+.doc .foot-note{margin-top:40px;padding-top:18px;border-top:1px solid #cbd4cc;color:var(--ink-mute);font-size:15px}
+.doc-foot{background:var(--abyss)}
+.go{min-height:100vh;display:grid;place-items:center;text-align:center;padding:30px}
+.go h1{font-size:clamp(44px,9vw,84px);margin:22px 0 10px}
+.go p{color:var(--mute)}
+.go .stores{justify-content:center}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .sweep{animation:none;transform:rotate(-40deg)}
+  .dot,.dot i{animation:none}.dot{opacity:1}
+}
+</style>
+
+<script>(function(){var u=navigator.userAgent||"";var c=document.documentElement.classList;if(/android/i.test(u))c.add("is-android");else if(/iphone|ipad|ipod/i.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1))c.add("is-ios")})()</script>
+</head>
+<body class="doc-body">
+<a class="skip" href="#main">Ir para o conteúdo</a>
+<header class="doc-top"><div class="wrap top"><a class="brand" href="../"><img src="../img/icon-96.png" alt="" width="38" height="38">Sonnar</a><nav aria-label="Principal"><a class="pill" href="../#baixar">Baixar o app</a></nav></div></header>
+<main id="main" class="doc"><div class="wrap">
+<h1>Excluir conta</h1><p class="meta">App Sonnar (iOS e Android). Sem período de carência.</p>
+<p class="intro">Você mesmo exclui a conta, dentro do app, e não precisa da nossa aprovação. É imediato e não dá para desfazer.</p>
+<nav class="toc" aria-label="Nesta página"><a href="#app">Excluir pelo app</a><a href="#email">Sem acesso ao app: pedir por e-mail</a><a href="#apagado">O que é apagado</a><a href="#mantido">O que pode ser mantido</a><a href="#terceiros">Dados em serviços de terceiros</a></nav>
+
+<h2 id="app">Excluir pelo app</h2>
+<ol class="steps-l">
+<li>Abra o Sonnar e entre na sua conta.</li>
+<li>Toque no seu avatar, no canto da tela, para abrir o perfil.</li>
+<li>Escolha <strong>“Excluir minha conta”</strong>.</li>
+<li>Leia o aviso e digite <strong>EXCLUIR</strong> para confirmar. Depois toque em <strong>Excluir</strong>.</li>
+</ol>
+<p>Pronto: a conta é apagada na hora e a sessão é encerrada. O mesmo e-mail pode ser usado depois para criar uma conta nova, do zero.</p>
+
+<h2 id="email">Sem acesso ao app: pedir por e-mail</h2>
+<p>Se perdeu o aparelho, esqueceu a senha ou desinstalou o app, peça a exclusão por e-mail:</p>
+<ol>
+<li>Escreva para <a href="mailto:lgcolgcoster@gmail.com">lgcolgcoster@gmail.com</a>, a partir do <strong>e-mail cadastrado</strong> no Sonnar.</li>
+<li>Use o assunto <strong>“Excluir minha conta Sonnar”</strong> e, se quiser, informe nome e e-mail da conta.</li>
+<li>Respondemos para confirmar e concluímos a exclusão em até 15 dias, como a LGPD determina.</li>
+</ol>
+<div class="note">Se quiser apagar só alguns dados (por exemplo, a foto ou o endereço de trabalho) sem excluir a conta, também pode pedir pelo mesmo e-mail.</div>
+
+<h2 id="apagado">O que é apagado</h2>
+<ul>
+<li>Seu perfil: nome, descrição, foto, contatos publicados, endereço de trabalho e região de atendimento.</li>
+<li>Seus anúncios, ativos ou desativados.</li>
+<li>Suas conversas e as mensagens que você enviou.</li>
+<li>As avaliações que você deixou e as que recebeu.</li>
+<li>Seus pontos e conquistas.</li>
+<li>Sua última posição transmitida.</li>
+<li>Denúncias e bloqueios feitos por você.</li>
+<li>Suas credenciais de acesso, inclusive o vínculo com a conta Google, e a sessão salva no aparelho.</li>
+</ul>
+
+<h2 id="mantido">O que pode ser mantido</h2>
+<ul>
+<li>Denúncias de outros usuários contra a sua conta e registros mínimos de segurança, quando houver obrigação legal ou necessidade de apurar abuso, pelo menor prazo possível e sem ligação com um perfil que deixou de existir.</li>
+<li>Registros de acesso exigidos por lei (Marco Civil da Internet).</li>
+<li>Cópias de segurança do banco de dados, por alguns dias, até serem sobrescritas no ciclo normal.</li>
+</ul>
+<p>Nada disso é usado para publicidade.</p>
+
+<h2 id="terceiros">Dados em serviços de terceiros</h2>
+<p>Estatísticas e relatórios de falha já enviados ao Firebase (Google) e eventos de instalação enviados à Meta ficam sob as regras de retenção dessas empresas. Para limitar a Meta, apague ou redefina o ID de publicidade do aparelho (iPhone: Ajustes &gt; Privacidade e Segurança &gt; Rastreamento; Android: Configurações &gt; Google &gt; Anúncios). Mais em <a href="../privacidade/#meta">Política de privacidade</a>.</p>
+<p>Dúvidas: <a href="mailto:lgcolgcoster@gmail.com">lgcolgcoster@gmail.com</a>.</p>
+
+</div></main>
+<footer class="doc-foot"><div class="wrap">
+  <div class="foot">
+    <div><h2>Sonnar</h2><p>Encontre quem presta serviço perto de você, agora.</p>
+    <address style="margin-top:14px">LUIS GUSTAVO DE CASTRO OLIVEIRA 72545968153<br>CNPJ 31.554.365/0001-91<br>1 AV SHIGS 706, Bloco G, nº 67, Asa Sul, Brasília/DF, CEP 70350-757</address></div>
+    <div><h2>Páginas</h2><ul>
+      <li><a href="../">Início</a></li>
+      <li><a href="../privacidade/">Política de privacidade</a></li>
+      <li><a href="../termos/">Termos de uso</a></li>
+      <li><a href="../excluir-conta/">Excluir conta</a></li></ul></div>
+    <div><h2>Contato</h2><ul>
+      <li><a href="mailto:lgcolgcoster@gmail.com">lgcolgcoster@gmail.com</a></li>
+      <li><a href="https://apps.apple.com/br/app/id6817808128" rel="noopener">App Store</a></li>
+      <li><a href="https://play.google.com/store/apps/details?id=br.tec.rai.thirdparty.sonnar&hl=pt_BR" rel="noopener">Google Play</a></li></ul>
+    <p style="margin-top:12px">Dúvidas, denúncias e pedidos sobre seus dados.</p></div>
+  </div>
+  <p class="copy">© 2026 Sonnar. App Store é marca da Apple Inc. Google Play é marca da Google LLC.</p>
+</div></footer>
+
+</body>
+</html>

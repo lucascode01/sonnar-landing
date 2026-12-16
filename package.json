@@ -1,0 +1,22 @@
+{
+  "name": "sonnar-landing",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@fontsource/big-shoulders-display": "^5.3.1",
+    "@fontsource/hanken-grotesk": "^5.3.1",
+    "chrome-launcher": "^1.2.3",
+    "lighthouse": "^13.8.0",
+    "puppeteer-core": "^26.2.0",
+    "qrcode": "^1.5.4"
+  }
+}
