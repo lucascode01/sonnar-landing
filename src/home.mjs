@@ -25,14 +25,13 @@ const ringsSvg = `<svg viewBox="0 0 400 400" aria-hidden="true" focusable="false
   <path d="M200 10V390M10 200H390" stroke="rgba(232,240,234,.08)" stroke-width="1"/>
 </svg>`;
 
-const miniMap = `<svg viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="190" fill="none" stroke="#5b615d" stroke-width="6"/><circle cx="200" cy="200" r="128" fill="none" stroke="#2c322e" stroke-width="30"/><circle cx="200" cy="200" r="62" fill="none" stroke="#5b615d" stroke-width="8"/><path d="M200 200 L200 12 A188 188 0 0 1 350 90 Z" fill="rgba(0,255,20,.3)"/><g fill="#00ff14"><circle cx="262" cy="118" r="11"/><circle cx="118" cy="262" r="11"/><circle cx="296" cy="272" r="11"/></g><circle cx="200" cy="200" r="12" fill="#e8f0ea"/></svg>`;
 
 const faqs = [
   ["O Sonnar é gratuito?", "Baixar o app é gratuito. O Sonnar não intermedeia pagamento nem cobra comissão sobre o serviço: preço e forma de pagar são combinados diretamente entre você e o prestador."],
   ["Como o Sonnar acha prestadores perto de mim?", "Você abre o radar e o app usa a sua posição atual para listar quem está disponível, do mais perto para o mais longe. Prestadores que não estão transmitindo no momento podem aparecer pelo endereço de trabalho que informaram."],
   ["Preciso deixar a localização ligada o tempo todo?", "Para buscar, basta permitir a localização enquanto usa o app. Quem presta serviço só transmite a posição se aceitar o consentimento e ligar o anúncio, e pode pausar quando quiser. No iPhone, a transmissão para se você fechar o app pelo multitarefa."],
   ["Outras pessoas veem minha posição exata?", "Não. A posição mostrada a outros usuários é aproximada, arredondada para uma grade de cerca de 100 metros. O endereço de trabalho do prestador também não é exibido."],
-  ["Como faço para entrar?", "Com e-mail e senha, no iPhone e no Android. No Android também dá para entrar com a conta Google."],
+  ["Preciso criar conta?", "Para anunciar, sim: o cadastro é com e-mail e senha, no iPhone e no Android, e no Android também dá para entrar com a conta Google. Para explorar o radar, o app abre sem exigir login."],
   ["Como funciona o pagamento e a garantia do serviço?", "O Sonnar só aproxima as pessoas. Não verificamos identidade, qualificação ou antecedentes de quem anuncia, e não somos parte do negócio. Confira quem é a pessoa, veja as avaliações e combine tudo antes de fechar."],
   ["Como denuncio ou bloqueio alguém?", `No perfil público de qualquer usuário há as opções de denunciar e bloquear. Analisamos as denúncias em até 24 horas. Mais regras nos <a href="termos/">Termos de uso</a>.`],
   ["Como excluo minha conta e meus dados?", `Pelo próprio app: toque no seu avatar, escolha “Excluir minha conta” e confirme. É imediato. Se não tem mais acesso ao app, peça por e-mail. O passo a passo está em <a href="excluir-conta/">Excluir conta</a>.`],
@@ -82,11 +81,11 @@ const body = `
 </div></section>
 
 <section id="como-funciona" class="band"><div class="wrap">
-  <div class="sec-head"><h2>Do radar à conversa em três toques</h2></div>
+  <div class="sec-head"><h2>Do radar ao contato em três toques</h2></div>
   <ol class="steps">
-    <li><h3>Abra o radar</h3><p>Veja quem está transmitindo agora, por distância. Busque por serviço ou filtre por categoria.</p></li>
-    <li><h3>Toque num resultado</h3><p>O perfil mostra o que a pessoa faz, o que dizem sobre ela e os contatos que ela publicou.</p></li>
-    <li><h3>Fale e combine</h3><p>Converse pelo chat do app ou pelos contatos do perfil. Preço e pagamento ficam entre vocês.</p></li>
+    <li><h3>Abra o radar</h3><p>Veja quem está transmitindo agora, por distância. Digite o serviço que você precisa e ajuste o alcance da busca.</p></li>
+    <li><h3>Toque num resultado</h3><p>O perfil mostra o que a pessoa faz, a nota que ela recebeu e os contatos que ela publicou.</p></li>
+    <li><h3>Fale e combine</h3><p>Chame pelo WhatsApp, telefone ou outro contato do perfil. Preço e pagamento ficam entre vocês.</p></li>
   </ol>
 </div></section>
 
@@ -94,29 +93,23 @@ const body = `
   <div class="sec-head"><h2>Para quem procura. Para quem presta.</h2><p>O mesmo radar serve aos dois lados: um encontra, o outro é encontrado.</p></div>
   <div class="two">
     <div class="side"><h3>Procura um serviço</h3><p>Resolva o que é urgente com quem está perto e disponível.</p>
-      <ul><li>Resultados ordenados por distância</li><li>Perfil com avaliações de quem já conversou</li><li>Chat dentro do app, sem passar seu número</li><li>Bloqueio e denúncia em qualquer perfil</li></ul></div>
+      <ul><li>Resultados ordenados por distância</li><li>Avaliações de quem já contratou ou contatou</li><li>Contato direto: WhatsApp, telefone, e-mail ou Instagram</li><li>Bloqueio e denúncia em qualquer perfil</li></ul></div>
     <div class="side pro"><h3>Presta serviço</h3><p>Apareça para quem está por perto, na hora em que você pode atender.</p>
       <ul><li>Monte seu perfil com foto, descrição e contatos</li><li>Publique anúncios e defina até onde você atende</li><li>Ligue e desligue a transmissão quando quiser</li><li>Sem comissão sobre o que você cobra</li></ul></div>
   </div>
 </div></section>
 
 <section id="telas" class="band"><div class="wrap">
-  <div class="sec-head"><h2>O app por dentro</h2></div></div>
+  <div class="sec-head"><h2>O app por dentro</h2><p>Capturas reais do Sonnar, com perfis fictícios de demonstração.</p></div></div>
   <div class="phones">
-    <figure class="phone-fig"><div class="phone" role="img" aria-label="Tela do radar com três prestadores no mapa e uma lista de resultados por distância"><div class="ui"><div class="bar">Buscar serviço</div><div class="map">${miniMap}</div>
-      <div class="sheet"><div class="row"><span>Eletricista</span><span>300 m</span></div><div class="row"><span>Diarista</span><span>700 m</span></div><div class="row"><span>Encanador</span><span>1,2 km</span></div></div></div></div>
-      <figcaption>Radar: quem está por perto, em ordem de distância.</figcaption></figure>
-    <figure class="phone-fig"><div class="phone" role="img" aria-label="Tela de perfil de prestador com avaliações e botão de conversar"><div class="ui c"><div class="av">E</div><div class="h4">Eletricista residencial</div><div class="stars" aria-hidden="true">★★★★★</div>
-      <div style="text-align:left"><span class="chip">Instalação</span><span class="chip">Reparos</span><span class="chip">Atende até 5 km</span></div>
-      <span class="btnx">Conversar no app</span><span class="btnx ghost">Denunciar ou bloquear</span></div></div>
-      <figcaption>Perfil: o que a pessoa faz, avaliações e contatos.</figcaption></figure>
-    <figure class="phone-fig"><div class="phone" role="img" aria-label="Tela de anunciar com a transmissão ligada e o raio de atendimento"><div class="ui"><div class="h4" style="margin-top:6px">Anunciar</div>
-      <div class="sw"><span>Sonar ligado</span><span class="tg"></span></div>
-      <div class="sw" style="display:block"><span>Raio de atendimento</span><div class="rng"></div><span style="color:var(--mute)">até 5 km</span></div>
-      <span class="btnx">Criar anúncio</span></div></div>
-      <figcaption>Anunciar: você liga, desliga e escolhe até onde vai.</figcaption></figure>
+    <figure class="phone-fig"><div class="phone"><img src="img/app-explore.webp" width="460" height="1000" alt="Tela Descobrir do Sonnar: radar com cinco prestadores e a lista de serviços por perto, ordenada por distância" loading="lazy" decoding="async"></div>
+      <figcaption>Descobrir: busque o serviço, ajuste o alcance e veja quem está por perto.</figcaption></figure>
+    <figure class="phone-fig"><div class="phone"><img src="img/app-profile.webp" width="460" height="1000" alt="Perfil de um prestador no Sonnar, com descrição, nota 4,9, contatos e serviços" loading="lazy" decoding="async"></div>
+      <figcaption>Perfil: o que a pessoa faz, a nota e os contatos que ela publicou.</figcaption></figure>
+    <figure class="phone-fig"><div class="phone"><img src="img/app-progress.webp" width="460" height="1000" alt="Tela Meu progresso do Sonnar, com nível, pontos de experiência e conquistas" loading="lazy" decoding="async"></div>
+      <figcaption>Meu progresso: nível e conquistas conforme você usa o app.</figcaption></figure>
   </div>
-  <p class="disc">Telas ilustrativas do app.</p>
+  <p class="disc">Capturas do app com dados de demonstração.</p>
 </section>
 
 <section id="controle"><div class="wrap">
@@ -126,7 +119,7 @@ const body = `
     <div><h3>Você pausa quando quiser</h3><p>O aparelho avisa enquanto a transmissão está ativa. Ao parar, sua posição é apagada do servidor.</p></div>
     <div><h3>Ninguém vê o ponto exato</h3><p>Outros usuários recebem uma posição aproximada, de cerca de 100 metros.</p></div>
     <div><h3>Bloqueie e denuncie</h3><p>Denúncias são analisadas em até 24 horas. Não há tolerância com conteúdo ofensivo.</p></div>
-    <div><h3>Conversa dentro do app</h3><p>Fale com o prestador sem precisar passar seu telefone.</p></div>
+    <div><h3>Avaliações de verdade</h3><p>Só quem entrou em contato com o prestador pode avaliá-lo, com nota e comentário.</p></div>
     <div><h3>Exclua tudo quando quiser</h3><p>“Excluir minha conta” no perfil apaga seus dados na hora. <a href="excluir-conta/" style="color:var(--phos)">Veja como</a>.</p></div>
   </div>
 </div></section>
