@@ -1,5 +1,5 @@
 // Dados e constantes do site. Tudo que muda por ambiente vem de variáveis.
-export const SITE_URL = (process.env.SITE_URL || "https://lucascode01.github.io/sonnar-landing").replace(/\/$/, "");
+export const SITE_URL = (process.env.SITE_URL || "https://www.sonnar.live").replace(/\/$/, "");
 // ID do Pixel da Meta (site). Vazio = desligado: nenhum script de terceiro e nenhum banner.
 export const PIXEL_ID = process.env.PIXEL_ID || "";
 

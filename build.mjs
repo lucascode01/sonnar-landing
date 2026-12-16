@@ -36,4 +36,5 @@ write("robots.txt", `User-agent: *\nAllow: /\nSitemap: ${SITE_URL}/sitemap.xml\n
 write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${["/", "/privacidade/", "/termos/", "/excluir-conta/"].map((p) => `<url><loc>${SITE_URL}${p}</loc></url>`).join("\n")}\n</urlset>\n`);
 write("manifest.webmanifest", JSON.stringify({ name: "Sonnar", short_name: "Sonnar", lang: "pt-BR", start_url: "./", display: "browser", background_color: "#040705", theme_color: "#040705", icons: [{ src: "img/icon-192.png", sizes: "192x192", type: "image/png" }, { src: "img/icon-512.png", sizes: "512x512", type: "image/png" }] }));
 write(".nojekyll", "");
+if (!SITE_URL.includes("github.io")) write("CNAME", new URL(SITE_URL).hostname + "\n");
 console.log("ok", SITE_URL, PIXEL_ID ? "pixel:" + PIXEL_ID : "pixel:off");
