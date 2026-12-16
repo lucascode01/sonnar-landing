@@ -8,8 +8,8 @@ export const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace
 
 export function storeButtons(root, where) {
   return `<div class="stores">
-    <a class="ios" href="${IOS_URL}" data-store="ios" data-where="${where}" rel="noopener"><img src="${root}img/badge-appstore.svg" alt="Baixar na App Store" width="143.6" height="48"></a>
-    <a class="and" href="${ANDROID_URL}" data-store="android" data-where="${where}" rel="noopener"><img src="${root}img/badge-play.png" alt="Disponível no Google Play" width="182" height="70"></a>
+    <a class="ios" href="${IOS_URL}" data-store="ios" data-where="${where}" rel="noopener"><img src="${root}img/badge-appstore.svg" alt="Baixar na App Store" width="120" height="40"></a>
+    <a class="and" href="${ANDROID_URL}" data-store="android" data-where="${where}" rel="noopener"><img src="${root}img/badge-play.png" alt="Disponível no Google Play" width="400" height="154"></a>
   </div>`;
 }
 

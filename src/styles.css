@@ -38,7 +38,7 @@ p{margin:0}
 h1{font-size:clamp(52px,6.8vw,100px);text-wrap:balance}
 .lede{margin-top:22px;max-width:30em;font-size:clamp(17px,1.7vw,20px);color:#c5d0c8}
 .stores{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:30px}
-.stores a{display:block;line-height:0;border-radius:10px}
+.stores a{display:block;line-height:0;border-radius:10px;flex:none}.stores img{max-width:none}
 .stores .ios img{height:48px;width:auto}
 .stores .and img{height:70px;width:auto;margin:-11px -4px}
 .is-android .stores .ios{order:2}.is-android .stores .and{order:1}
@@ -47,7 +47,7 @@ h1{font-size:clamp(52px,6.8vw,100px);text-wrap:balance}
 .qr svg{width:92px;height:92px;border-radius:8px;background:#fff;padding:6px;flex:none}
 @media(min-width:960px) and (hover:hover) and (pointer:fine){.qr{display:flex}}
 
-@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.radar-wrap{width:min(78%,440px)}.dot b{font-size:12px;padding:2px 6px}}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.radar-wrap{width:min(78%,440px)}.dot b{font-size:12px;padding:2px 6px}.dot b small{margin-left:4px}.radar .dot.fl b{left:14px;right:auto}.dot b{font-size:11px}}
 /* radar */
 .radar-wrap{position:relative;justify-self:center;width:min(100%,560px)}
 .radar{position:relative;aspect-ratio:1;width:100%}

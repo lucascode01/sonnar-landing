@@ -62,7 +62,7 @@ p{margin:0}
 h1{font-size:clamp(52px,6.8vw,100px);text-wrap:balance}
 .lede{margin-top:22px;max-width:30em;font-size:clamp(17px,1.7vw,20px);color:#c5d0c8}
 .stores{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:30px}
-.stores a{display:block;line-height:0;border-radius:10px}
+.stores a{display:block;line-height:0;border-radius:10px;flex:none}.stores img{max-width:none}
 .stores .ios img{height:48px;width:auto}
 .stores .and img{height:70px;width:auto;margin:-11px -4px}
 .is-android .stores .ios{order:2}.is-android .stores .and{order:1}
@@ -71,7 +71,7 @@ h1{font-size:clamp(52px,6.8vw,100px);text-wrap:balance}
 .qr svg{width:92px;height:92px;border-radius:8px;background:#fff;padding:6px;flex:none}
 @media(min-width:960px) and (hover:hover) and (pointer:fine){.qr{display:flex}}
 
-@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.radar-wrap{width:min(78%,440px)}.dot b{font-size:12px;padding:2px 6px}}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.radar-wrap{width:min(78%,440px)}.dot b{font-size:12px;padding:2px 6px}.dot b small{margin-left:4px}.radar .dot.fl b{left:14px;right:auto}.dot b{font-size:11px}}
 /* radar */
 .radar-wrap{position:relative;justify-self:center;width:min(100%,560px)}
 .radar{position:relative;aspect-ratio:1;width:100%}
@@ -246,8 +246,8 @@ footer address{font-style:normal;line-height:1.6}
     <h1>Encontre quem presta serviço perto de você, agora.</h1>
     <p class="lede">O Sonnar é um radar de prestadores. Quem está disponível aparece na tela, ordenado pela distância até você. Sem lista parada de anúncios.</p>
     <div id="baixar"><div class="stores">
-    <a class="ios" href="https://apps.apple.com/br/app/id6817808128" data-store="ios" data-where="hero" rel="noopener"><img src="img/badge-appstore.svg" alt="Baixar na App Store" width="143.6" height="48"></a>
-    <a class="and" href="https://play.google.com/store/apps/details?id=br.tec.rai.thirdparty.sonnar&hl=pt_BR" data-store="android" data-where="hero" rel="noopener"><img src="img/badge-play.png" alt="Disponível no Google Play" width="182" height="70"></a>
+    <a class="ios" href="https://apps.apple.com/br/app/id6817808128" data-store="ios" data-where="hero" rel="noopener"><img src="img/badge-appstore.svg" alt="Baixar na App Store" width="120" height="40"></a>
+    <a class="and" href="https://play.google.com/store/apps/details?id=br.tec.rai.thirdparty.sonnar&hl=pt_BR" data-store="android" data-where="hero" rel="noopener"><img src="img/badge-play.png" alt="Disponível no Google Play" width="400" height="154"></a>
   </div></div>
     <p class="fine">Grátis para baixar. iPhone e Android.</p>
     <div class="qr"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 37 37" shape-rendering="crispEdges"><path fill="#ffffff" d="M0 0h37v37H0z"/><path stroke="#040705" d="M0 0.5h7m6 0h3m1 0h4m2 0h1m1 0h2m1 0h1m1 0h7M0 1.5h1m5 0h1m2 0h1m3 0h3m1 0h1m3 0h1m3 0h3m2 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m1 0h2m2 0h2m1 0h2m3 0h3m1 0h1m3 0h1m1 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m1 0h1m1 0h1m4 0h3m4 0h1m1 0h4m2 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m1 0h3m2 0h2m2 0h1m1 0h2m1 0h2m4 0h1m1 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m1 0h1m1 0h2m1 0h3m1 0h1m2 0h2m4 0h2m2 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M8 7.5h6m2 0h1m2 0h1m1 0h3m2 0h1m1 0h1M0 8.5h1m1 0h5m2 0h1m2 0h1m3 0h2m2 0h1m1 0h5m3 0h5M0 9.5h5m5 0h3m2 0h1m3 0h3m1 0h1m2 0h1m4 0h1m2 0h2M0 10.5h3m1 0h1m1 0h1m1 0h4m3 0h2m3 0h1m3 0h1m2 0h5m3 0h2M1 11.5h1m1 0h1m1 0h1m1 0h1m2 0h4m1 0h1m3 0h1m1 0h1m2 0h1m1 0h4m1 0h1m4 0h1M1 12.5h1m1 0h7m2 0h1m2 0h1m1 0h1m1 0h2m3 0h4m1 0h4m2 0h2M3 13.5h1m4 0h1m3 0h1m6 0h3m1 0h2m1 0h1m1 0h2m1 0h1M0 14.5h1m2 0h5m2 0h1m2 0h3m2 0h1m1 0h1m1 0h1m3 0h4m1 0h3m1 0h2M2 15.5h1m2 0h1m6 0h3m3 0h5m5 0h5m3 0h1M1 16.5h4m1 0h1m2 0h2m1 0h1m2 0h1m2 0h2m2 0h1m2 0h2m3 0h3m1 0h3M3 17.5h2m3 0h1m1 0h1m1 0h5m1 0h3m2 0h1m4 0h2m1 0h1m2 0h2M2 18.5h2m2 0h2m4 0h3m2 0h2m1 0h1m1 0h1m2 0h1m1 0h1m1 0h3m2 0h3M1 19.5h1m2 0h1m2 0h1m1 0h1m1 0h1m1 0h2m1 0h1m1 0h2m1 0h2m4 0h3m2 0h1m3 0h1M0 20.5h1m1 0h2m1 0h5m1 0h2m3 0h2m2 0h1m2 0h3m1 0h1m1 0h2m1 0h3M0 21.5h2m1 0h1m1 0h1m6 0h1m3 0h3m1 0h1m1 0h2m1 0h1m2 0h2m3 0h1m1 0h1M0 22.5h2m3 0h3m1 0h1m1 0h7m2 0h1m1 0h1m1 0h1m1 0h4m1 0h3m1 0h2M2 23.5h4m1 0h3m1 0h2m2 0h1m1 0h2m1 0h2m1 0h1m2 0h1m2 0h4m2 0h2M4 24.5h1m1 0h1m1 0h1m1 0h2m1 0h1m1 0h2m2 0h2m3 0h1m1 0h5m1 0h1m1 0h3M0 25.5h1m1 0h3m4 0h3m2 0h2m2 0h3m1 0h2m1 0h2m1 0h2m1 0h1m2 0h1M0 26.5h1m1 0h2m1 0h3m1 0h1m2 0h2m1 0h4m1 0h1m1 0h1m2 0h6m4 0h2M0 27.5h1m3 0h1m3 0h1m2 0h1m3 0h1m4 0h3m1 0h1m2 0h1m1 0h1m1 0h1M0 28.5h1m1 0h1m3 0h7m1 0h4m4 0h1m2 0h2m1 0h8M8 29.5h1m2 0h1m4 0h1m1 0h3m1 0h2m1 0h1m2 0h1m3 0h2m1 0h1M0 30.5h7m5 0h2m1 0h2m1 0h1m2 0h2m2 0h2m1 0h1m1 0h1m1 0h1m1 0h3M0 31.5h1m5 0h1m1 0h1m1 0h2m3 0h2m3 0h3m1 0h1m1 0h1m1 0h1m3 0h2M0 32.5h1m1 0h3m1 0h1m1 0h1m1 0h1m7 0h1m3 0h11m1 0h3M0 33.5h1m1 0h3m1 0h1m1 0h1m2 0h1m1 0h4m2 0h3m1 0h1m1 0h1m1 0h2m1 0h1m1 0h1m3 0h1M0 34.5h1m1 0h3m1 0h1m1 0h3m1 0h2m7 0h2m3 0h1m1 0h1m6 0h2M0 35.5h1m5 0h1m2 0h1m1 0h1m1 0h2m1 0h1m3 0h5m2 0h2m1 0h1m1 0h1m3 0h1M0 36.5h7m1 0h3m1 0h1m1 0h1m1 0h3m1 0h1m1 0h1m1 0h3m2 0h1m2 0h5"/></svg>
@@ -261,7 +261,7 @@ footer address{font-style:normal;line-height:1.6}
   <circle cx="200" cy="200" r="128" fill="none" stroke="#5b615d" stroke-width="2" stroke-dasharray="2 7"/>
   <circle cx="200" cy="200" r="62" fill="none" stroke="#5b615d" stroke-width="5"/>
   <path d="M200 10V390M10 200H390" stroke="rgba(232,240,234,.08)" stroke-width="1"/>
-</svg><div class="sweep"></div><div class="dot" style="left:58.7%;top:38.9%;--d:0.63s"><i></i><b>Eletricista<small>300 m</small></b></div><div class="dot" style="left:69.3%;top:65.0%;--d:2.13s"><i></i><b>Diarista<small>700 m</small></b></div><div class="dot l" style="left:31.6%;top:79.5%;--d:3.53s"><i></i><b>Encanador<small>1,2 km</small></b></div><div class="dot l" style="left:30.5%;top:52.7%;--d:4.37s"><i></i><b>Marceneiro<small>450 m</small></b></div><div class="dot l" style="left:23.0%;top:20.0%;--d:5.30s"><i></i><b>Pintor<small>1,8 km</small></b></div><span class="you"></span>
+</svg><div class="sweep"></div><div class="dot" style="left:58.7%;top:38.9%;--d:0.63s"><i></i><b>Eletricista<small>300 m</small></b></div><div class="dot" style="left:69.3%;top:65.0%;--d:2.13s"><i></i><b>Diarista<small>700 m</small></b></div><div class="dot l" style="left:31.6%;top:79.5%;--d:3.53s"><i></i><b>Encanador<small>1,2 km</small></b></div><div class="dot l" style="left:34.2%;top:52.2%;--d:4.37s"><i></i><b>Marceneiro<small>450 m</small></b></div><div class="dot l fl" style="left:23.0%;top:20.0%;--d:5.30s"><i></i><b>Pintor<small>1,8 km</small></b></div><span class="you"></span>
     </div>
     <p class="radar-cap">Exemplo ilustrativo.</p>
   </div>
@@ -325,8 +325,8 @@ footer address{font-style:normal;line-height:1.6}
 <section class="final"><div class="wrap">
   <h2>Abra o radar e veja quem está perto.</h2>
   <div class="stores">
-    <a class="ios" href="https://apps.apple.com/br/app/id6817808128" data-store="ios" data-where="rodape" rel="noopener"><img src="img/badge-appstore.svg" alt="Baixar na App Store" width="143.6" height="48"></a>
-    <a class="and" href="https://play.google.com/store/apps/details?id=br.tec.rai.thirdparty.sonnar&hl=pt_BR" data-store="android" data-where="rodape" rel="noopener"><img src="img/badge-play.png" alt="Disponível no Google Play" width="182" height="70"></a>
+    <a class="ios" href="https://apps.apple.com/br/app/id6817808128" data-store="ios" data-where="rodape" rel="noopener"><img src="img/badge-appstore.svg" alt="Baixar na App Store" width="120" height="40"></a>
+    <a class="and" href="https://play.google.com/store/apps/details?id=br.tec.rai.thirdparty.sonnar&hl=pt_BR" data-store="android" data-where="rodape" rel="noopener"><img src="img/badge-play.png" alt="Disponível no Google Play" width="400" height="154"></a>
   </div>
 </div></section>
 </main>

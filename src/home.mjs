@@ -7,14 +7,14 @@ const PINGS = [
   [38, 0.3, "Eletricista", "300 m"],
   [128, 0.52, "Diarista", "700 m"],
   [212, 0.74, "Encanador", "1,2 km"],
-  [262, 0.42, "Marceneiro", "450 m"],
+  [262, 0.34, "Marceneiro", "450 m"],
   [318, 0.86, "Pintor", "1,8 km"],
 ];
 const dots = PINGS.map(([a, r, name, dist]) => {
   const x = 50 + r * 47 * Math.sin((a * Math.PI) / 180);
   const y = 50 - r * 47 * Math.cos((a * Math.PI) / 180);
   const d = ((a / 360) * PERIOD).toFixed(2);
-  return `<div class="dot${a > 180 ? " l" : ""}" style="left:${x.toFixed(1)}%;top:${y.toFixed(1)}%;--d:${d}s"><i></i><b>${name}<small>${dist}</small></b></div>`;
+  return `<div class="dot${a > 180 ? " l" : ""}${name === "Pintor" ? " fl" : ""}" style="left:${x.toFixed(1)}%;top:${y.toFixed(1)}%;--d:${d}s"><i></i><b>${name}<small>${dist}</small></b></div>`;
 }).join("");
 
 const ringsSvg = `<svg viewBox="0 0 400 400" aria-hidden="true" focusable="false">

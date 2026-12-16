@@ -62,7 +62,7 @@ p{margin:0}
 h1{font-size:clamp(52px,6.8vw,100px);text-wrap:balance}
 .lede{margin-top:22px;max-width:30em;font-size:clamp(17px,1.7vw,20px);color:#c5d0c8}
 .stores{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:30px}
-.stores a{display:block;line-height:0;border-radius:10px}
+.stores a{display:block;line-height:0;border-radius:10px;flex:none}.stores img{max-width:none}
 .stores .ios img{height:48px;width:auto}
 .stores .and img{height:70px;width:auto;margin:-11px -4px}
 .is-android .stores .ios{order:2}.is-android .stores .and{order:1}
@@ -71,7 +71,7 @@ h1{font-size:clamp(52px,6.8vw,100px);text-wrap:balance}
 .qr svg{width:92px;height:92px;border-radius:8px;background:#fff;padding:6px;flex:none}
 @media(min-width:960px) and (hover:hover) and (pointer:fine){.qr{display:flex}}
 
-@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.radar-wrap{width:min(78%,440px)}.dot b{font-size:12px;padding:2px 6px}}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.radar-wrap{width:min(78%,440px)}.dot b{font-size:12px;padding:2px 6px}.dot b small{margin-left:4px}.radar .dot.fl b{left:14px;right:auto}.dot b{font-size:11px}}
 /* radar */
 .radar-wrap{position:relative;justify-self:center;width:min(100%,560px)}
 .radar{position:relative;aspect-ratio:1;width:100%}
@@ -239,8 +239,8 @@ footer address{font-style:normal;line-height:1.6}
 <img src="../img/icon-192.png" alt="" width="96" height="96" style="margin:auto;border-radius:22px">
 <h1>Abrindo a loja…</h1><p>Se nada acontecer, escolha a sua:</p>
 <div style="margin-top:22px"><div class="stores">
-    <a class="ios" href="https://apps.apple.com/br/app/id6817808128" data-store="ios" data-where="ir" rel="noopener"><img src="../img/badge-appstore.svg" alt="Baixar na App Store" width="143.6" height="48"></a>
-    <a class="and" href="https://play.google.com/store/apps/details?id=br.tec.rai.thirdparty.sonnar&hl=pt_BR" data-store="android" data-where="ir" rel="noopener"><img src="../img/badge-play.png" alt="Disponível no Google Play" width="182" height="70"></a>
+    <a class="ios" href="https://apps.apple.com/br/app/id6817808128" data-store="ios" data-where="ir" rel="noopener"><img src="../img/badge-appstore.svg" alt="Baixar na App Store" width="120" height="40"></a>
+    <a class="and" href="https://play.google.com/store/apps/details?id=br.tec.rai.thirdparty.sonnar&hl=pt_BR" data-store="android" data-where="ir" rel="noopener"><img src="../img/badge-play.png" alt="Disponível no Google Play" width="400" height="154"></a>
   </div></div>
 <p style="margin-top:22px"><a href="../" style="color:var(--phos)">Conhecer o Sonnar</a></p></div></main>
 <script>(function(){var u=navigator.userAgent||"",q=location.search.replace(/^\?/,"");
