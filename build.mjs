@@ -25,9 +25,8 @@ const goBody = `<main id="main" class="go"><div>
 var ios=/iphone|ipad|ipod/i.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1),and=/android/i.test(u);
 var t=null;if(ios)t=${JSON.stringify(IOS_URL)};
 else if(and){t=${JSON.stringify(ANDROID_URL)};if(q)t+="&referrer="+encodeURIComponent(q.slice(0,900))}
-if(t)location.replace(t);else location.replace("../"+(q?"?"+q:""))})()</script>
-<noscript><meta http-equiv="refresh" content="0;url=../"></noscript>`;
-write("ir/index.html", page({ title: "Baixar o Sonnar", desc: "Abrindo a loja do seu celular para baixar o Sonnar.", path: "/ir/", root: "../", kind: "go", noindex: true, body: goBody }));
+if(t)location.replace(t);else location.replace("../"+(q?"?"+q:""))})()</script>`;
+write("ir/index.html", page({ title: "Baixar o Sonnar", desc: "Abrindo a loja do seu celular para baixar o Sonnar.", path: "/ir/", root: "../", kind: "go", noindex: true, body: goBody, headExtra: '<noscript><meta http-equiv="refresh" content="0; url=../"></noscript>' }));
 
 write("404.html", page({ title: "Página não encontrada — Sonnar", desc: "Página não encontrada.", path: "/404.html", root: "/sonnar-landing/".replace("/sonnar-landing/", process.env.NOT_FOUND_ROOT ?? new URL(SITE_URL).pathname.replace(/\/?$/, "/")), kind: "go", noindex: true,
   body: `<main id="main" class="go"><div><h1>Não achamos essa página</h1><p><a href="__ROOT__" style="color:var(--phos)">Voltar ao início</a></p></div></main>` }));

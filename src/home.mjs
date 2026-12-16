@@ -102,11 +102,11 @@ const body = `
 <section id="telas" class="band"><div class="wrap">
   <div class="sec-head"><h2>O app por dentro</h2><p>Capturas reais do Sonnar, com perfis fictícios de demonstração.</p></div></div>
   <div class="phones">
-    <figure class="phone-fig"><div class="phone"><img src="img/app-explore.webp" width="460" height="1000" alt="Tela Descobrir do Sonnar: radar com cinco prestadores e a lista de serviços por perto, ordenada por distância" loading="lazy" decoding="async"></div>
+    <figure class="phone-fig"><div class="phone"><img src="img/app-explore.webp" width="460" height="1000" alt="Tela Descobrir do Sonnar: radar com cinco prestadores e a lista de serviços por perto, ordenada por distância"></div>
       <figcaption>Descobrir: busque o serviço, ajuste o alcance e veja quem está por perto.</figcaption></figure>
-    <figure class="phone-fig"><div class="phone"><img src="img/app-profile.webp" width="460" height="1000" alt="Perfil de um prestador no Sonnar, com descrição, nota 4,9, contatos e serviços" loading="lazy" decoding="async"></div>
+    <figure class="phone-fig"><div class="phone"><img src="img/app-profile.webp" width="460" height="1000" alt="Perfil de um prestador no Sonnar, com descrição, nota 4,9, contatos e serviços"></div>
       <figcaption>Perfil: o que a pessoa faz, a nota e os contatos que ela publicou.</figcaption></figure>
-    <figure class="phone-fig"><div class="phone"><img src="img/app-progress.webp" width="460" height="1000" alt="Tela Meu progresso do Sonnar, com nível, pontos de experiência e conquistas" loading="lazy" decoding="async"></div>
+    <figure class="phone-fig"><div class="phone"><img src="img/app-progress.webp" width="460" height="1000" alt="Tela Meu progresso do Sonnar, com nível, pontos de experiência e conquistas"></div>
       <figcaption>Meu progresso: nível e conquistas conforme você usa o app.</figcaption></figure>
   </div>
   <p class="disc">Capturas do app com dados de demonstração.</p>

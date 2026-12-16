@@ -58,8 +58,8 @@ p{margin:0}
 
 /* hero */
 .hero{position:relative;overflow:hidden;padding:clamp(28px,5vw,64px) 0 clamp(48px,7vw,96px)}
-.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,56px);align-items:center}
-h1{font-size:clamp(52px,6.8vw,100px);text-wrap:balance}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(24px,4vw,56px);align-items:center}
+h1{font-size:clamp(50px,5.7vw,86px);text-wrap:balance}
 .lede{margin-top:22px;max-width:30em;font-size:clamp(17px,1.7vw,20px);color:#c5d0c8}
 .stores{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:30px}
 .stores a{display:block;line-height:0;border-radius:10px;flex:none}.stores img{max-width:none}
@@ -72,11 +72,12 @@ h1{font-size:clamp(52px,6.8vw,100px);text-wrap:balance}
 @media(min-width:960px) and (hover:hover) and (pointer:fine){.qr{display:flex}}
 
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr}.radar-wrap{width:min(78%,440px)}.dot b{font-size:12px;padding:2px 6px}.dot b small{margin-left:4px}.radar .dot.fl b{left:14px;right:auto}.dot b{font-size:11px}}
+@media(max-width:380px){.dot b{font-size:10.5px;padding:2px 5px}.dot b small{display:none}}
 /* radar */
 .radar-wrap{position:relative;justify-self:center;width:min(100%,560px)}
 .radar{position:relative;aspect-ratio:1;width:100%}
 .radar svg{position:absolute;inset:0;width:100%;height:100%}
-.sweep{position:absolute;inset:3%;border-radius:50%;background:conic-gradient(from 0deg,transparent 0 240deg,rgba(0,255,20,.04) 270deg,rgba(0,255,20,.34) 358deg,var(--phos) 360deg);animation:spin 6s linear infinite;-webkit-mask:radial-gradient(circle,transparent 0 11%,#000 11.5%);mask:radial-gradient(circle,transparent 0 11%,#000 11.5%)}
+.sweep{position:absolute;inset:3%;border-radius:50%;background:conic-gradient(from 0deg,transparent 0 240deg,rgba(0,255,20,.04) 270deg,rgba(0,255,20,.34) 358deg,var(--phos) 360deg);animation:spin 6s linear infinite;-webkit-mask-image:radial-gradient(circle,transparent 11%,#000 11.5%);mask-image:radial-gradient(circle,transparent 11%,#000 11.5%)}
 @keyframes spin{to{transform:rotate(360deg)}}
 .dot{position:absolute;width:0;height:0;animation:hit 6s linear infinite backwards;animation-delay:var(--d);opacity:.3}
 .dot i{position:absolute;left:-6px;top:-6px;width:12px;height:12px;border-radius:50%;background:var(--phos);box-shadow:0 0 0 0 rgba(0,255,20,.6)}
@@ -231,6 +232,7 @@ footer address{font-style:normal;line-height:1.6}
 }
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"O Sonnar é gratuito?","acceptedAnswer":{"@type":"Answer","text":"Baixar o app é gratuito. O Sonnar não intermedeia pagamento nem cobra comissão sobre o serviço: preço e forma de pagar são combinados diretamente entre você e o prestador."}},{"@type":"Question","name":"Como o Sonnar acha prestadores perto de mim?","acceptedAnswer":{"@type":"Answer","text":"Você abre o radar e o app usa a sua posição atual para listar quem está disponível, do mais perto para o mais longe. Prestadores que não estão transmitindo no momento podem aparecer pelo endereço de trabalho que informaram."}},{"@type":"Question","name":"Preciso deixar a localização ligada o tempo todo?","acceptedAnswer":{"@type":"Answer","text":"Para buscar, basta permitir a localização enquanto usa o app. Quem presta serviço só transmite a posição se aceitar o consentimento e ligar o anúncio, e pode pausar quando quiser. No iPhone, a transmissão para se você fechar o app pelo multitarefa."}},{"@type":"Question","name":"Outras pessoas veem minha posição exata?","acceptedAnswer":{"@type":"Answer","text":"Não. A posição mostrada a outros usuários é aproximada, arredondada para uma grade de cerca de 100 metros. O endereço de trabalho do prestador também não é exibido."}},{"@type":"Question","name":"Preciso criar conta?","acceptedAnswer":{"@type":"Answer","text":"Para anunciar, sim: o cadastro é com e-mail e senha, no iPhone e no Android, e no Android também dá para entrar com a conta Google. Para explorar o radar, o app abre sem exigir login."}},{"@type":"Question","name":"Como funciona o pagamento e a garantia do serviço?","acceptedAnswer":{"@type":"Answer","text":"O Sonnar só aproxima as pessoas. Não verificamos identidade, qualificação ou antecedentes de quem anuncia, e não somos parte do negócio. Confira quem é a pessoa, veja as avaliações e combine tudo antes de fechar."}},{"@type":"Question","name":"Como denuncio ou bloqueio alguém?","acceptedAnswer":{"@type":"Answer","text":"No perfil público de qualquer usuário há as opções de denunciar e bloquear. Analisamos as denúncias em até 24 horas. Mais regras nos Termos de uso."}},{"@type":"Question","name":"Como excluo minha conta e meus dados?","acceptedAnswer":{"@type":"Answer","text":"Pelo próprio app: toque no seu avatar, escolha “Excluir minha conta” e confirme. É imediato. Se não tem mais acesso ao app, peça por e-mail. O passo a passo está em Excluir conta."}},{"@type":"Question","name":"Quem pode usar?","acceptedAnswer":{"@type":"Answer","text":"Maiores de 18 anos. Menores só com permissão e supervisão do responsável legal."}}]},{"@type":"MobileApplication","name":"Sonnar","operatingSystem":"iOS, Android","applicationCategory":"LifestyleApplication","description":"Encontre quem presta serviço perto de você, agora.","downloadUrl":["https://apps.apple.com/br/app/id6817808128","https://play.google.com/store/apps/details?id=br.tec.rai.thirdparty.sonnar&hl=pt_BR"],"offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"},"url":"https://www.sonnar.live/","image":"https://www.sonnar.live/img/icon-512.png"}]}</script>
+
 <script>(function(){var u=navigator.userAgent||"";var c=document.documentElement.classList;if(/android/i.test(u))c.add("is-android");else if(/iphone|ipad|ipod/i.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1))c.add("is-ios")})()</script>
 </head>
 <body class="">
@@ -289,11 +291,11 @@ footer address{font-style:normal;line-height:1.6}
 <section id="telas" class="band"><div class="wrap">
   <div class="sec-head"><h2>O app por dentro</h2><p>Capturas reais do Sonnar, com perfis fictícios de demonstração.</p></div></div>
   <div class="phones">
-    <figure class="phone-fig"><div class="phone"><img src="img/app-explore.webp" width="460" height="1000" alt="Tela Descobrir do Sonnar: radar com cinco prestadores e a lista de serviços por perto, ordenada por distância" loading="lazy" decoding="async"></div>
+    <figure class="phone-fig"><div class="phone"><img src="img/app-explore.webp" width="460" height="1000" alt="Tela Descobrir do Sonnar: radar com cinco prestadores e a lista de serviços por perto, ordenada por distância"></div>
       <figcaption>Descobrir: busque o serviço, ajuste o alcance e veja quem está por perto.</figcaption></figure>
-    <figure class="phone-fig"><div class="phone"><img src="img/app-profile.webp" width="460" height="1000" alt="Perfil de um prestador no Sonnar, com descrição, nota 4,9, contatos e serviços" loading="lazy" decoding="async"></div>
+    <figure class="phone-fig"><div class="phone"><img src="img/app-profile.webp" width="460" height="1000" alt="Perfil de um prestador no Sonnar, com descrição, nota 4,9, contatos e serviços"></div>
       <figcaption>Perfil: o que a pessoa faz, a nota e os contatos que ela publicou.</figcaption></figure>
-    <figure class="phone-fig"><div class="phone"><img src="img/app-progress.webp" width="460" height="1000" alt="Tela Meu progresso do Sonnar, com nível, pontos de experiência e conquistas" loading="lazy" decoding="async"></div>
+    <figure class="phone-fig"><div class="phone"><img src="img/app-progress.webp" width="460" height="1000" alt="Tela Meu progresso do Sonnar, com nível, pontos de experiência e conquistas"></div>
       <figcaption>Meu progresso: nível e conquistas conforme você usa o app.</figcaption></figure>
   </div>
   <p class="disc">Capturas do app com dados de demonstração.</p>

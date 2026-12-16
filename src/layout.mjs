@@ -32,7 +32,7 @@ b.addEventListener("click",function(e){var c=e.target.dataset.c;if(!c)return;loc
 window.sonnarConsentReset=function(){localStorage.removeItem(K);b.hidden=false};
 })()</script>` : "";
 
-export function page({ title, desc, path, root, body, kind = "site", noindex = false, jsonld = "", ogImage = "img/og.png" }) {
+export function page({ title, desc, path, root, body, kind = "site", noindex = false, jsonld = "", ogImage = "img/og.png", headExtra = "" }) {
   const url = `${SITE_URL}${path}`;
   const og = `${SITE_URL}/${ogImage}`;
   const bodyClass = kind === "doc" ? "doc-body" : "";
@@ -63,6 +63,7 @@ ${noindex ? '<meta name="robots" content="noindex,follow">' : '<meta name="robot
 <link rel="preload" href="${root}fonts/display-800.woff2" as="font" type="font/woff2" crossorigin>
 <style>${css.replaceAll("__ROOT__", root)}</style>
 ${jsonld}
+${headExtra}
 ${osScript}
 </head>
 <body class="${bodyClass}">
